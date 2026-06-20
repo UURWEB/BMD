@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Companies — BMD Inc.</title>
+<link rel="icon" href="assets/bmd-logo.png">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+
+<div id="progressBar" class="progress"></div>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/bmd-logo.png" alt="BMD Inc. emblem">
+      <div><small>Diversified Holdings Group</small><strong>BMD Inc.</strong></div>
+    </a>
+    <button id="menuButton" class="menu-button" type="button">Menu</button>
+    <nav id="mainNav" class="nav">
+      <a href="index.html" class="">Home</a><a href="companies.html" class="active">Companies</a><a href="about.html" class="">About</a><a href="news.html" class="">News</a><a href="contact.html" class="">Contact</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle appearance">◐</button>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-hero"><div class="shell"><span class="eyebrow">GROUP PORTFOLIO</span><h1>Our companies.</h1><p>BMD Inc. manages controlled businesses, wholly owned group services, partial ownership interests, and long-term commercial investments.</p></div></section>
+<section class="section"><div class="shell"><div id="portfolioFilters" class="filter-bar"></div><div id="companyGrid" class="cards"></div></div></section>
+<section class="section alt"><div class="shell">
+  <div class="section-head"><div><span class="eyebrow">OWNERSHIP APPROACH</span><h2>Different structures.<br>One group strategy.</h2></div><p>BMD uses the ownership structure best suited to each company, ranging from full ownership to partial investment and operating support.</p></div>
+  <div class="values">
+    <article class="value-card"><b>01</b><h3>Wholly owned operations</h3><p>Businesses developed and operated directly within the BMD group.</p></article>
+    <article class="value-card"><b>02</b><h3>Controlled companies</h3><p>Established brands supported by BMD capital, property, logistics, and oversight.</p></article>
+    <article class="value-card"><b>03</b><h3>Partial ownership</h3><p>Strategic investments where BMD supports growth without replacing existing management.</p></article>
+  </div>
+</div></section>
+</main>
+<dialog id="companyDialog" class="modal"><button id="companyDialogClose" class="modal-close" type="button">×</button><div id="companyDialogBody" class="modal-content"></div></dialog>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/bmd-logo.png" alt="">
+        <div>
+          <strong>BMD Inc.</strong>
+          <p>A diversified U.U.R. holding and operating company with interests in consumer goods, hospitality, defense manufacturing, logistics, property, industrial services, and investment.</p>
+        </div>
+      </div>
+      <div><h4>Company</h4><a href="about.html">About BMD</a><a href="companies.html">Portfolio</a><a href="news.html">Newsroom</a></div>
+      <div><h4>Operations</h4><a href="companies.html">Consumer goods</a><a href="companies.html">Defense</a><a href="companies.html">Logistics</a></div>
+      <div><h4>Contact</h4><a href="contact.html">Corporate office</a><a href="contact.html">Business inquiries</a><a href="contact.html">Media</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 1926 BMD Inc. All rights reserved.</span><span id="corporateClock"></span></div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+
+<script type="module" src="assets/portfolio.js"></script>
+</body></html>

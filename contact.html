@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — BMD Inc.</title>
+<link rel="icon" href="assets/bmd-logo.png">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+
+<div id="progressBar" class="progress"></div>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/bmd-logo.png" alt="BMD Inc. emblem">
+      <div><small>Diversified Holdings Group</small><strong>BMD Inc.</strong></div>
+    </a>
+    <button id="menuButton" class="menu-button" type="button">Menu</button>
+    <nav id="mainNav" class="nav">
+      <a href="index.html" class="">Home</a><a href="companies.html" class="">Companies</a><a href="about.html" class="">About</a><a href="news.html" class="">News</a><a href="contact.html" class="active">Contact</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle appearance">◐</button>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-hero"><div class="shell"><span class="eyebrow">CONTACT BMD INC.</span><h1>Start a conversation.</h1><p>Contact the BMD corporate office about partnerships, property, procurement, portfolio companies, media, or general business inquiries.</p></div></section>
+<section class="section"><div class="shell contact-layout">
+  <aside class="contact-info">
+    <span class="eyebrow">CORPORATE OFFICE</span><h2>BMD Inc.</h2>
+    <div class="contact-list">
+      <article><small>Head office</small><strong>Central City, U.U.R.</strong></article>
+      <article><small>General inquiries</small><strong>Corporate switchboard</strong></article>
+      <article><small>Business development</small><strong>BMD Capital & Ventures</strong></article>
+      <article><small>Operating hours</small><strong>Monday–Friday · Central Standard Time</strong></article>
+    </div>
+  </aside>
+  <form id="contactForm" class="contact-form">
+    <span class="eyebrow">INQUIRY FORM</span><h2>Send a message</h2>
+    <div class="form-row">
+      <label>Name<input required name="name"></label>
+      <label>Organization<input name="organization"></label>
+    </div>
+    <div class="form-row">
+      <label>Email<input required type="email" name="email"></label>
+      <label>Department<select name="department"><option>General corporate</option><option>Business development</option><option>Portfolio company</option><option>Property</option><option>Media</option></select></label>
+    </div>
+    <label>Subject<input required name="subject"></label>
+    <label>Message<textarea required name="message"></textarea></label>
+    <button class="button primary" type="submit">Prepare inquiry</button>
+    <p id="formMessage" class="form-message"></p>
+  </form>
+</div></section>
+</main>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/bmd-logo.png" alt="">
+        <div>
+          <strong>BMD Inc.</strong>
+          <p>A diversified U.U.R. holding and operating company with interests in consumer goods, hospitality, defense manufacturing, logistics, property, industrial services, and investment.</p>
+        </div>
+      </div>
+      <div><h4>Company</h4><a href="about.html">About BMD</a><a href="companies.html">Portfolio</a><a href="news.html">Newsroom</a></div>
+      <div><h4>Operations</h4><a href="companies.html">Consumer goods</a><a href="companies.html">Defense</a><a href="companies.html">Logistics</a></div>
+      <div><h4>Contact</h4><a href="contact.html">Corporate office</a><a href="contact.html">Business inquiries</a><a href="contact.html">Media</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 1926 BMD Inc. All rights reserved.</span><span id="corporateClock"></span></div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+
+</body></html>
